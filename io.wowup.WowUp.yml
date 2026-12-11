@@ -38,8 +38,8 @@ modules:
     sources:
       - type: file
         dest-filename: wowup.AppImage
-        url: https://github.com/WowUp/WowUp.CF/releases/download/v2.25.5/WowUp-CF-2.25.5.AppImage
-        sha256: 387792c43c1359ddc35e6781000a06ff0fc38fb55785dc029a7d97f4f13a4839
+        url: https://github.com/WowUp/WowUp.CF/releases/download/v2.26.0/WowUp-CF-2.26.0.AppImage
+        sha256: ac9918ad52d9c6aa34e9dbd81f830342388c9a2d1e82a7694ad2221dedde0d4e
         only-arches: [x86_64]
       - type: file
         path: wowup.sh
